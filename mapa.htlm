@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priezvisko Meno: Vrtuľníky MI</title>
+</head>
+<body>
+  <h1>Vrtuľníky MI</h1>
+  <p>Kliknutím na vybraný vrtuľník zobrazíte jeho obrázok v plnej veľkosti.</p>
+
+  <!-- Obrázok s mapou -->
+  <img src="vrtulniky.jpeg" alt="Mapa vrtuľníkov MI" usemap="#vrtulnikyMap" width="800" height="400">
+
+  <!-- Definícia obrázkovej mapy -->
+  <map name="vrtulnikyMap">
+    <!-- Oblasť pre vrtuľník MI-8 -->
+    <area shape="rect" coords="50,100,250,300" href="mi8.jpg" alt="Vrtuľník MI-8" target="_blank">
+
+    <!-- Oblasť pre vrtuľník MI-17 -->
+    <area shape="rect" coords="300,100,500,300" href="mi17.jpg" alt="Vrtuľník MI-17" target="_blank">
+
+    <!-- Oblasť pre vrtuľník MI-24 -->
+    <area shape="rect" coords="550,100,750,300" href="mi24.jpg" alt="Vrtuľník MI-24" target="_blank">
+  </map>
+
+  <footer>
+    <p>&copy; 2025 Priezvisko Meno</p>
+  </footer>
+</body>
+</html>
